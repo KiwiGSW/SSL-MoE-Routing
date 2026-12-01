@@ -1,0 +1,9 @@
+# Core
+torch
+torchaudio
+torchlibrosa
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm

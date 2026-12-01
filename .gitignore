@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Training artifacts: checkpoints, logs, pid files
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.pid
+*.log
+_stab.txt
+
+# Local-only experiment tooling (not part of the architecture repo)
+eval_*.py
+extract_analysis.py
+eval_pure_mam.py
+tar_labels.py
+scripts/
+figures/
+results/
+*.npz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
